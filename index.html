@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Saurabh Mishra | Physiotherapist & Online Rehab Coach</title>
+<meta name="description" content="Saurabh Mishra - BPT Physiotherapist & Online Rehab Coach. Helping you fix pain, improve posture, and get stronger with evidence-based physiotherapy." />
+
+<style>
+:root{
+  --primary:#2563eb;
+  --dark:#0f172a;
+  --light:#f8fafc;
+  --gray:#64748b;
+  --accent:#22c55e;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+
+body{
+  background:var(--light);
+  color:var(--dark);
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  background:#fff;
+  padding:16px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+  z-index:100;
+}
+
+nav h1{
+  font-size:20px;
+  color:var(--primary);
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--gray);
+  font-weight:500;
+}
+
+nav a:hover{
+  color:var(--primary);
+}
+
+/* HERO */
+.hero{
+  padding:80px 24px 70px;
+  text-align:center;
+  background:linear-gradient(135deg,#2563eb,#1e40af);
+  color:#fff;
+}
+
+.hero img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+  border:4px solid #fff;
+}
+
+.hero h2{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  opacity:.95;
+  max-width:650px;
+  margin:0 auto 28px;
+}
+
+/* CTA BUTTON */
+.cta-button{
+  display:inline-block;
+  background:#fff;
+  color:var(--primary);
+  padding:14px 28px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  transition:.25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+}
+
+/* SECTIONS */
+.section{
+  max-width:1100px;
+  margin:auto;
+  padding:60px 24px;
+}
+
+.section h3{
+  font-size:28px;
+  margin-bottom:24px;
+  color:var(--primary);
+}
+
+/* GRID */
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#fff;
+  padding:22px;
+  border-radius:14px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.05);
+}
+
+/* CREDENTIAL BAR */
+.credentials{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:10px;
+}
+
+.badge{
+  background:#e0ecff;
+  color:var(--primary);
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:14px;
+  font-weight:600;
+}
+
+/* CONTACT */
+.contact a{
+  display:inline-block;
+  margin-right:16px;
+  margin-top:12px;
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  background:#25D366;
+  color:#fff;
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:26px;
+  text-decoration:none;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+  z-index:999;
+}
+
+/* MOBILE */
+@media (max-width:768px){
+  nav ul{display:none;}
+  .hero h2{font-size:26px;}
+  .section{padding:50px 18px;}
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--gray);
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Saurabh Mishra</h1>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Programs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="YOUR_PHOTO_URL_HERE" alt="Saurabh Mishra Photo" />
+  <h2>Physiotherapist & Online Rehab Coach</h2>
+  <p>
+    I help busy professionals fix pain, improve posture, and build strength
+    through evidence-based physiotherapy and personalized rehab plans.
+  </p>
+  <a class="cta-button" href="https://wa.me/919011493914" target="_blank">
+    Chat on WhatsApp
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h3>About Me</h3>
+  <p>
+    I’m Saurabh Mishra, a BPT-qualified Physiotherapist specializing in
+    pain management, posture correction, and performance-focused rehabilitation.
+    My approach combines clinical physiotherapy with modern strength principles
+    to help you recover faster and move better in daily life.
+  </p>
+
+  <div class="credentials">
+    <span class="badge">BPT Qualified</span>
+    <span class="badge">Evidence-Based Rehab</span>
+    <span class="badge">Online & Remote Coaching</span>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h3>Core Expertise</h3>
+  <div class="card-grid">
+    <div class="card">✔ Musculoskeletal Rehabilitation</div>
+    <div class="card">✔ Pain Management Protocols</div>
+    <div class="card">✔ Posture Correction</div>
+    <div class="card">✔ Injury Prevention</div>
+    <div class="card">✔ Strength & Conditioning</div>
+    <div class="card">✔ Online Rehab Coaching</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <h3>Experience</h3>
+  <div class="card-grid">
+    <div class="card">
+      <h4>Freelance Physiotherapist</h4>
+      <p>Online & Home Visit Based</p>
+      <p>Present</p>
+    </div>
+    <div class="card">
+      <h4>Fitness & Rehab Coach</h4>
+      <p>Independent Practice</p>
+      <p>Ongoing</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS / PROJECTS -->
+<section id="projects" class="section">
+  <h3>Programs</h3>
+  <div class="card-grid">
+    <div class="card">
+      <h4>Online Pain Relief Plan</h4>
+      <p>Personalized rehab guidance for neck, back, and posture issues.</p>
+      <a href="https://wa.me/919011493914" target="_blank">Enquire on WhatsApp</a>
+    </div>
+    <div class="card">
+      <h4>Posture & Mobility Coaching</h4>
+      <p>Structured plan to improve flexibility, movement, and daily comfort.</p>
+      <a href="https://wa.me/919011493914" target="_blank">Enquire on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <h3>Contact</h3>
+  <p>Ready to start your recovery journey? Message directly on WhatsApp.</p>
+  <a href="https://wa.me/919011493914" target="_blank">WhatsApp</a>
+  <a href="mailto:your@email.com">Email</a>
+  <a href="#">Instagram</a>
+</section>
+
+<footer>
+  © 2026 Saurabh Mishra. All rights reserved.
+</footer>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a class="whatsapp-float" href="https://wa.me/919011493914" target="_blank">💬</a>
+
+</body>
+</html>
